@@ -1,9 +1,11 @@
 # Binarios e imagenes de disco
 *.iso
+!/sistema operativo/sereos.iso
 *.img
 *.raw
 # Media pesada
 *.mp4
+!/documentacion/video/Presentacion_Final_SereOS.mp4
 *.mov
 *.mkv
 *.webm
