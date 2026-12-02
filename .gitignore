@@ -35,3 +35,6 @@ node_modules/
 documentacion/video/raw/
 documentacion/video/build/
 documentacion/video/audio/
+
+.claude/
+.cursor/

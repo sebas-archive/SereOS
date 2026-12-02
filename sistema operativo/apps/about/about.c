@@ -280,7 +280,7 @@ static void about_draw(struct window *w) {
 
 	/* ---- pie de pagina ---- */
 	text_draw_center(TEXT_CAPTION, inner_x + inner_w / 2, y,
-	                 "Proyecto final de Sistemas Operativos - UMB 2026",
+	                 "SereOS - 2026",
 	                 theme.text_dim);
 	text_draw_center(TEXT_CAPTION, inner_x + inner_w / 2,
 	                 y + cap_h + SP_1,

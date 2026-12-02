@@ -49,9 +49,9 @@ Detalle completo del sistema de diseño (tokens, tipografía, métricas,
 contraste, comparativa antes/después) en [docs/DESIGN.md](docs/DESIGN.md).
 Comparativa visual: [docs/screenshots/compare_before_after.png](docs/screenshots/compare_before_after.png).
 
-## Componentes y proyecto final
+## Componentes del proyecto
 
-El proyecto final se organiza en dos componentes con **una sola copia** de cada
+El proyecto se organiza en dos componentes con **una sola copia** de cada
 lógica:
 
 * **`sistema operativo/`** (esta carpeta): kernel, drivers, memoria, RAMFS,
@@ -268,7 +268,7 @@ en [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
 ## Créditos y atribuciones
 
-* Proyecto final de **Sistemas Operativos — UMB 2026**.
+* SereOS — 2026.
 * **PAC-MAN SereOS** es el videojuego arcade del proyecto, con lógica y render
   propios. La versión definitiva usa **recursos privados de `Res`** (frutas,
   cuerpos de fantasmas recoloreados, fuente arcade Press Start K y PCM de sus

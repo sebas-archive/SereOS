@@ -79,7 +79,7 @@ icono queda vacio o escaso, falla con codigo 1 y no emite los datos.
 
 ## Licencia
 
-Arte original creado para SereOS (proyecto final de Sistemas Operativos,
-UMB 2026). Se distribuye con el propio proyecto; no contiene material de
+Arte original creado para SereOS
+(2026). Se distribuye con el propio proyecto; no contiene material de
 terceros. Los datos generados y el generador pueden reutilizarse dentro de
 SereOS.

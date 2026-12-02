@@ -15,7 +15,6 @@ conservan sus propias condiciones:
 | Datos derivados de esos recursos | `Pac-man SereOS/assets/sfx_res.c`, `sprites_res.c`, `font_arcade.c` | Derivados de los anteriores; misma restricción. |
 | Fuente *Press Start K* (© 2001-2002 codeman38) | `Pac-man SereOS/assets/res_original/prstartk.ttf` | Sin licencia declarada en el archivo; uso privado/académico con atribución. Ver `assets/fonts/LICENSE_ARCADE.md`. |
 | Tipografías **Inter** y **JetBrains Mono** | No se distribuyen como archivos: se usan en tiempo de compilación para generar `graphics/text_data.c` | SIL Open Font License 1.1. Ver `assets/fonts/LICENSE.md`. |
-| Informe APA 7, presentación y diagramas | `documentacion/` | Documentos académicos del equipo; no se licencian bajo MIT. |
 
 Los nombres y personajes de PAC-MAN son marcas de sus respectivos titulares
 (Namco). Este proyecto no reclama autoría sobre ellos y no está afiliado ni

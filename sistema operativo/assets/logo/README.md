@@ -43,6 +43,6 @@ transparente; se copia byte a byte del original y no se modifica.
 ## Propiedad y licencia
 
 Ambos recursos fueron proporcionados por el propietario del proyecto para uso
-exclusivo en SereOS (proyecto final de Sistemas Operativos, UMB 2026). No
+exclusivo en SereOS. No
 redistribuir los logotipos fuera del proyecto sin permiso del propietario. Los
 archivos originales se conservan sin modificaciones en este directorio.

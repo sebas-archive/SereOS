@@ -319,7 +319,7 @@ static void cmd_about(shell_t *sh) {
 	out_write(sh, "Componentes: GDT, IDT con excepciones, PIC 8259, PIT, teclado y\n");
 	out_write(sh, "raton PS/2, consola VGA, framebuffer, RAMFS, planificador cooperativo,\n");
 	out_write(sh, "escritorio grafico y shell compartida.\n");
-	out_write(sh, "Proyecto final de Sistemas Operativos - UMB 2026\n");
+	out_write(sh, "SereOS - 2026\n");
 }
 
 static void cmd_version(shell_t *sh) {

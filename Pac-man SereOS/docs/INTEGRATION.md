@@ -37,7 +37,7 @@ app_t *app_game(void);
 
 ## 2. Compilacion de la libreria
 
-Desde el directorio raiz del proyecto final:
+Desde el directorio raiz del proyecto:
 
 ```sh
 make -C "PAC-MAN SereOS" sereos

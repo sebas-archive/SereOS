@@ -1,6 +1,6 @@
 # PAC-MAN SereOS — documentación del juego
 
-**PAC-MAN SereOS** es el videojuego arcade del proyecto final SereOS. Vive en
+**PAC-MAN SereOS** es el videojuego arcade del proyecto SereOS. Vive en
 el **componente independiente `../Pac-man SereOS/`** (carpeta hermana de
 `sistema operativo/`), con **una sola copia** de la lógica y el render y dos
 backends: **SereOS nativo** (freestanding i686) y **Linux** (SDL2). El sistema

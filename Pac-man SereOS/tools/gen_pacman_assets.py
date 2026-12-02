@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """tools/gen_pacman_assets.py - generador reproducible de los sprites de
-Pacman SereOS (proyecto final de Sistemas Operativos, UMB 2026).
+Pacman SereOS.
 
 Arte 100% ORIGINAL creado para SereOS: no se copia ni se deriva ningun
 sprite de Pac-Man / Namco / Paku-Paku. Solo se toma como referencia la
@@ -902,7 +902,7 @@ def draw_sprite_sheet(path, pacman, ghosts, fright, flash, eyes, fruits, life, k
     d.text((30, CH - 40),
            "generado por tools/gen_pacman_assets.py | 35 sprites | damero = pixeles transparentes (0xF81F)",
            font=small, fill=DIM)
-    d.text((CW - 330, CH - 40), "SereOS Desktop 1.0 - UMB 2026", font=small, fill=ACCENT)
+    d.text((CW - 330, CH - 40), "SereOS Desktop 1.0 - 2026", font=small, fill=ACCENT)
 
     sheet.save(path)
     return path

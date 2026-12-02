@@ -66,7 +66,7 @@ void kernel_main(uint32_t magic, uint32_t mbi_addr) {
 	klog_init();
 
 	terminal_write_color(SEREOS_NAME " " SEREOS_VERSION " - Sistema operativo propio\n", VGA_YELLOW);
-	terminal_write_color("Proyecto final de Sistemas Operativos - UMB 2026\n\n", VGA_YELLOW);
+	terminal_write_color("SereOS - 2026\n\n", VGA_YELLOW);
 
 	if (magic != MULTIBOOT_BOOTLOADER_MAGIC) boot_fail("No fue cargado por un gestor Multiboot");
 	mbi = (struct multiboot_info *)mbi_addr;

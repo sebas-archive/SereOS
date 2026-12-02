@@ -409,8 +409,7 @@ SB16 (esta guía) o QEMU.
 
 **Sí funciona: en VirtualBox 7.2.22r175245 el SB16 de SereOS se detecta y
 suena.** Verificación empírica realizada el 2026-11-20 en este equipo
-(CachyOS + PipeWire 1.6.11), con el dictamen completo y los comandos exactos en
-[`Entregas tareas/evidencias-qa/vbox_audio/RESULTADO.md`](../../Entregas tareas/evidencias-qa/vbox_audio/RESULTADO.md).
+(CachyOS + PipeWire 1.6.11).
 
 ### 7.1 Veredicto y configuración medida
 
@@ -461,22 +460,7 @@ Audio playback:              enabled
 
 ### 7.3 Evidencia
 
-- Dictamen completo y comandos reproducibles:
-  [`Entregas tareas/evidencias-qa/vbox_audio/RESULTADO.md`](../../Entregas tareas/evidencias-qa/vbox_audio/RESULTADO.md)
-- Log serie del arranque + prueba:
-  [`serial_full.log`](../../Entregas tareas/evidencias-qa/vbox_audio/serial_full.log)
-- Captura del monitor del host durante `audiotest`:
-  [`vbox_audiotest.wav`](../../Entregas tareas/evidencias-qa/vbox_audio/vbox_audiotest.wav) y su
-  análisis numérico
-  [`vbox_audiotest.analysis.json`](../../Entregas tareas/evidencias-qa/vbox_audio/vbox_audiotest.analysis.json)
-- Espectrograma del bloque de tonos (440 → 660 → 880 → 1320 Hz):
-  [`vbox_audiotest_spectrogram_zoom.png`](../../Entregas tareas/evidencias-qa/vbox_audio/vbox_audiotest_spectrogram_zoom.png)
-- Terminal de SereOS con `audiotest` 4/4:
-  [`vbox_terminal_audiotest.png`](../../Entregas tareas/evidencias-qa/vbox_audio/vbox_terminal_audiotest.png)
-- Estado final de la VM (SB16 + pulse + apagada):
-  [`showvminfo_final_apagada.txt`](../../Entregas tareas/evidencias-qa/vbox_audio/showvminfo_final_apagada.txt)
-- Variante con backend ALSA:
-  [`run_result_alsa.json`](../../Entregas tareas/evidencias-qa/vbox_audio/run_result_alsa.json)
+La evidencia de esta verificación (logs, capturas de audio y espectrograma) no se incluye en el repositorio.
 
 ---
 

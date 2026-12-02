@@ -211,7 +211,7 @@ void fs_init(void) {
 		"  - escritorio grafico nativo con ventanas, dock y aplicaciones\n"
 		"  - terminal compartida entre la shell VGA y la app Terminal\n"
 		"\n"
-		"Proyecto final de Sistemas Operativos - UMB 2026\n"
+		"SereOS - 2026\n"
 		"SereOS es un sistema original, no una aplicacion ni una simulacion.\n");
 	seed_file("/home/record.txt", "0");
 

@@ -19,7 +19,7 @@
 
 [Descripción](#descripción-general) · [Características](#características) · [Capturas](#capturas) · [Arquitectura](#arquitectura) · [Inicio rápido](#inicio-rápido) · [Pruebas](#pruebas) · [Documentación](#documentación) · [Limitaciones](#limitaciones-conocidas)
 
-[Repositorio](https://github.com/sebas-archive/sereos02) · [Video de presentación](https://youtu.be/g7JM1tLCqa4) · [Informe APA 7](documentacion/ProyectoFinal_sistemas_operativos_APA7.pdf) · [Presentación](documentacion/presentacion/Presentacion_SereOS_Nueva.pptx)
+[Repositorio](https://github.com/sebas-archive/sereos02) · [Video de presentación](https://youtu.be/g7JM1tLCqa4)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Descripción general
 
-SereOS es el proyecto final de **Sistemas Operativos** de la Universidad Manuela Beltrán (noviembre de 2026). Se compone de dos piezas con **una sola copia de cada lógica**:
+SereOS es un sistema operativo educativo bare-metal con un juego integrado (noviembre de 2026). Se compone de dos piezas con **una sola copia de cada lógica**:
 
 | Componente | Ruta | Qué aporta |
 |---|---|---|
@@ -145,8 +145,6 @@ GRUB 2 (Multiboot 1)
 sereos02/
 ├── sistema operativo/     kernel, drivers, memoria, RAMFS, GUI, apps, shell, docs
 ├── Pac-man SereOS/        juego: core + render + plataformas SereOS/Linux + tests
-├── documentacion/         informe APA 7, presentación, diagramas, video y capturas
-├── Entregas tareas/       auditorías QA, evidencias y reportes de verificación
 └── assets/banner/         banners del README (claro/oscuro)
 ```
 
@@ -211,8 +209,6 @@ Casos cubiertos: `boot`, `terminal`, `files`, `monitor`, `about`, `game`, `audio
 
 | Documento | Contenido |
 |---|---|
-| [Informe final APA 7](documentacion/ProyectoFinal_sistemas_operativos_APA7.pdf) | Documento técnico completo (112 páginas) |
-| [Presentación](documentacion/presentacion/Presentacion_SereOS_Nueva.pptx) | 21 diapositivas de exposición |
 | [docs/FEATURES.md](sistema%20operativo/docs/FEATURES.md) | Lista honesta de lo implementado y cómo se verificó |
 | [docs/LIMITATIONS.md](sistema%20operativo/docs/LIMITATIONS.md) | Lo que no está implementado y por qué |
 | [docs/BUILD.md](sistema%20operativo/docs/BUILD.md) | Compilación paso a paso, compilador cruzado incluido |
@@ -247,11 +243,11 @@ Casos cubiertos: `boot`, `terminal`, `files`, `monitor`, `about`, `game`, `audio
 
 ## Créditos y licencia
 
-Proyecto académico de **Sistemas Operativos** — Universidad Manuela Beltrán, noviembre de 2026.
+SereOS, noviembre de 2026.
 
 El **código original** de SereOS y PAC-MAN SereOS se distribuye bajo **licencia MIT**: puedes usarlo, copiarlo, modificarlo y redistribuirlo citando el aviso de copyright de [LICENSE](LICENSE).
 
-- Código, kernel, GUI y documentación: equipo del proyecto.
+- Código, kernel, GUI y documentación: Sebastián Revelo.
 - Tipografías **Inter** y **JetBrains Mono**: SIL Open Font License 1.1 (se usan en tiempo de compilación, no se redistribuyen como archivos).
 - Recursos arcade de PAC-MAN (`Pac-man SereOS/assets/`): propiedad de sus autores, incluidos con atribución; **no** están cubiertos por el MIT y no se autoriza su redistribución pública.
 - El alcance exacto de cada licencia y de los contenidos de terceros está en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

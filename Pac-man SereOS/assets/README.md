@@ -1,7 +1,6 @@
 # Sprites originales de PAC-MAN SereOS
 
-Recursos graficos del juego **PAC-MAN SereOS** (SereOS Desktop v1.0, proyecto
-final de Sistemas Operativos - UMB 2026).
+Recursos graficos del juego **PAC-MAN SereOS** (SereOS Desktop v1.0).
 
 **El build por defecto usa derivados privados de `Res`** (frutas, cuerpo de
 fantasmas recoloreado y ojos) desde `assets/sprites_res.c`; se activan con

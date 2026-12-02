@@ -1,6 +1,6 @@
 # PAC-MAN SereOS
 
-Videojuego arcade **original** del proyecto final SereOS, con **una sola
+Videojuego arcade **original** del proyecto SereOS, con **una sola
 logica compartida** y **dos backends**: SereOS (nativo, freestanding) y Linux
 (SDL2). Entrega privada/academica: usa recursos de `Res` (arte/audio arcade)
 con atribucion y aviso de no redistribucion publica, y conserva el arte propio

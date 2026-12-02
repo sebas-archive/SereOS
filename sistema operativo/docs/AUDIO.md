@@ -357,7 +357,7 @@ SB16 (VirtualBox) o QEMU (ver `docs/AUDIO_VM.md`).
 ## 7. Licencias
 
 - `audio/sfx_data.c` y `audio/sfx_data.h`: **generados originalmente para
-  SereOS** por `tools/gen_audio.py` (autor: proyecto SereOS, UMB 2026). Se
+  SereOS** por `tools/gen_audio.py` (autor: Sebastián Revelo, SereOS 2026). Se
   pueden redistribuir con el sistema.
 - No se incluyen ni se han copiado WAV de Paku-Paku ni de ningun otro
   proyecto; esos audios son de terceros y **no se redistribuyen**.
